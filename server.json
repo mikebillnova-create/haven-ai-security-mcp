@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mikebillnova-create/haven-ai-security-mcp",
+  "title": "Haven AI Security",
+  "description": "Passive AI-app exposure checks, prompt-injection surface review and Supabase RLS review",
+  "repository": {
+    "url": "https://github.com/mikebillnova-create/haven-ai-security-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/mikebillnova-create/haven-ai-security-mcp/releases/download/v0.1.0/haven-ai-security-mcp-0.1.0.mcpb",
+      "fileSha256": "b5e3561818bbe5963c2d1856780fd567a62d5c3c2bb992befcbabb40853164b1",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # Haven AI Security MCP
 
+<!-- mcp-name: io.github.mikebillnova-create/haven-ai-security-mcp -->
+
 A small, self-contained MCP server (JSON-RPC 2.0, Python standard library only) with three tools:
 
 | Tool | What it does |
