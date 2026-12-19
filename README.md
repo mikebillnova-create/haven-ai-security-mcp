@@ -47,6 +47,12 @@ The self-test starts a local fixture HTTP server and checks the scanner, the red
 
 The tools find the common, cheap-to-detect problems. For a hand-tested review with proof, a fix and a re-test, see https://havendigital.co.uk.
 
+## Glama
+
+[![Haven AI Security MCP server](https://glama.ai/mcp/servers/mikebillnova-create/haven-ai-security-mcp/badges/score.svg)](https://glama.ai/mcp/servers/mikebillnova-create/haven-ai-security-mcp)
+
+This server is listed on Glama: https://glama.ai/mcp/servers/mikebillnova-create/haven-ai-security-mcp. There you can browse its tools and check its quality score before you install it.
+
 ## License
 
 MIT
