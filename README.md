@@ -43,6 +43,10 @@ The self-test starts a local fixture HTTP server and checks the scanner, the red
 - Every request has an 8-second timeout and responses are read with a size cap (at most 256 KB per file).
 - Findings report names, not values: env and config findings list variable names only. Finding evidence and quotes go through a redactor that masks values assigned to secret-like names (`KEY`, `TOKEN`, `SECRET`, `PASSWORD`, `CREDENTIAL`) and common token formats (OpenAI and Anthropic `sk-` keys, Stripe, GitHub, AWS, Slack, JWTs). It is pattern-based, so unusual formats can slip through: treat output from a real target as sensitive.
 
+## Operator Pack (paid)
+
+If you run audits with this server, the [Operator Pack](https://havendigital.co.uk/shop) (EUR 44) adds 21 extra rules, a 56-entry fix library, a report generator, a CI gate, a triage rubric and the client paperwork. Standard library only, and it reads this server's output; the server itself stays free and MIT.
+
 ## Manual review
 
 The tools find the common, cheap-to-detect problems. For a hand-tested review with proof, a fix and a re-test, see https://havendigital.co.uk.
